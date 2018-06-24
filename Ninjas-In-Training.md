@@ -12,6 +12,7 @@ Below you'll find [Binary Ninja](https://binary.ninja) specific resources, but t
 - [RE 102 / NYU Poly](https://prezi.com/e5a2tumdqocj/reverse-engineering-102-nyupoly-2010/)
 - [Modern Binary Exploitation from RPISEC](https://github.com/RPISEC/MBE)
 - [Reverse Engineering Workshop Week](http://www.cs.fsu.edu/~redwood/OffensiveSecurity/lectures.html)
+- [NSA Codebreaker Challenge Resources](https://codebreaker.ltsnet.net/resources)
 
 ## YouTube
 

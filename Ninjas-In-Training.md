@@ -41,7 +41,7 @@ Below you'll find [Binary Ninja](https://binary.ninja) specific resources, but t
 
 ## API references 
 
-- [User Docs on plugins](https://docs.binary.ninja/guide/plugins/index.html)
+- [User Docs on plugins](https://docs.binary.ninja/guide/plugins.html)
 - [Script snippets](https://ericfaehrmann.github.io/2019/05/19/binaryninja-api-samples.html)
 - [Example Plugins](https://github.com/Vector35/binaryninja-api/tree/dev/python/examples)
 - [Community Plugins](https://github.com/Vector35/community-plugins#binary-ninja-plugins)

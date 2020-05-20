@@ -33,7 +33,7 @@ Below you'll find [Binary Ninja](https://binary.ninja) specific resources, but t
 
 ## Blog Posts
 
-- [Learning the Binary Ninja API](http://www.auxy.xyz/tutorial/2019/02/23/Learning-Binary-Ninja-API.html)
+- [Using and Writing Plugins](https://docs.binary.ninja/guide/plugins.html)
 - [Binary Ninja](https://binary.ninja/blog/) - It goes without saying that the official Binary Ninja blog would be all about Binary Ninja! 
 - [Trail of Bits](https://blog.trailofbits.com/category/binary-ninja/) - Some of the best unofficial Binary Ninja content comes from the fine folks at [Trail of Bits](https://www.trailofbits.com/). 
 - [De-Obfuscating Jump Chains](https://thisissecurity.stormshield.com/2018/03/20/de-obfuscating-jump-chains-with-binary-ninja/)

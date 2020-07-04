@@ -14,8 +14,9 @@ Below you'll find [Binary Ninja](https://binary.ninja) specific resources, but t
 - [Reverse Engineering Workshop Week](http://www.cs.fsu.edu/~redwood/OffensiveSecurity/lectures.html)
 - [NSA Codebreaker Challenge Resources](https://codebreaker.ltsnet.net/resources)
 
-## YouTube
+## YouTube/Twitch
 
+- [Syrillian](https://www.twitch.tv/syrillian) (*I*) - Awesome long-form videos about Binary Ninja from Josh Watson, one of the most knowledgeable and helpful BN users.
 - [LiveOverflow](https://www.youtube.com/channel/UClcE-kVhqyiHCcjYwcpfj9w) (*B*) - Fantastic resource with high production quality and videos from in-depth to surface level.
 - [Gynvael](https://www.youtube.com/channel/UCCkVMojdBWS-JtH7TliWkVg) (*I*) - Not only does Gynvael do [Polish videos](https://www.youtube.com/user/GynvaelColdwind), but his english series is great as well. 
 - [Murmus](https://www.youtube.com/channel/UCUB9vOGEUpw7IKJRoR4PK-A) (*I*) - Murmus does CTF challenges and other security stuff in a livestream format

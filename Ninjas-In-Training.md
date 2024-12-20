@@ -32,6 +32,8 @@ Below you'll find [Binary Ninja](https://binary.ninja) specific resources, but t
 
 # Binary Ninja Specific
 
+Subreddit: https://www.reddit.com/r/BinaryNinja/
+
 ## Blog Posts
 
 - [Using and Writing Plugins](https://docs.binary.ninja/guide/plugins.html)
@@ -55,3 +57,13 @@ Below you'll find [Binary Ninja](https://binary.ninja) specific resources, but t
 - [Be a Binary Rockstar: Sophia DAntoine, Peter LaFosse, Rusty Wagner](https://vimeo.com/215511922)
 - [ripr: Run Slices of Binary Code from Python: Patrick Biernat](https://www.youtube.com/watch?v=KVErWmIQvlg)
 - [Aiding Static Analysis: Discovering Vulnerabilities in Binary Targets through Knowledge Graph Inferences: John Toterhi](http://www.irongeek.com/i.php?page=videos/derbycon7/t116-aiding-static-analysis-discovering-vulnerabilities-in-binary-targets-through-knowledge-graph-inferences-john-toterhi) - ([code](https://github.com/cetfor/PaperMachete)
+
+## CTF Writeup Links
+- [Pot of Gold – 37C3 CTF (2024)](https://www.synacktiv.com/publications/leveraging-binary-ninja-il-to-reverse-a-custom-isa-cracking-the-pot-of-gold-37c3)
+- [Number Game – Angstrom CTF (2022)](https://gist.github.com/SalScotto/1f00dea279cc5cf7f1eab99e8743dcbf)
+- [Baby XBee 1-2 – Source Zero Con CTF (2022)](https://blog.spookysec.net/szc-rev-eng/)
+- [baby-a-fallen-lap-ray – DEF CON CTF Quals (2021)](https://zackorndorff.com/2021/05/03/reversing-and-exploiting-a-program-running-in-an-undocumented-vm/)
+- [Measles – evlz CTF (2020)](https://jgeralnik.github.io/writeups/2020/09/27/measles/)
+- [2000 cuts with Binary Ninja – Trail of Bits Blog (2016)](https://blog.trailofbits.com/2016/06/03/2000-cuts-with-binary-ninja/)
+- [FlareOn 2024 Challenge 10 BN Solution](https://gist.github.com/mak/16d342594d26a9be8d0345c87d82bb3d)
+- [corMine 1 and 2](https://nnub.es/blog/en/ctf/corctf/2024/cormine/)
